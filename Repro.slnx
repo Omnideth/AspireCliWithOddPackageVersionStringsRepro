@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Repro.Function/Repro.Function.csproj" />
+  <Project Path="Repro.AppHost/Repro.AppHost.csproj" />
+  <Project Path="Repro.ServiceDefaults/Repro.ServiceDefaults.csproj" />
+</Solution>
